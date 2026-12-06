@@ -8,7 +8,7 @@
 
 Immutable date, time and timestamp objects built on CakePHP Chronos.
 
-[Documentation](https://raxos.dev/datetime/) | [Packagist](https://packagist.org/packages/raxos/datetime) | [Raxos](https://github.com/basmilius/raxos)
+[Documentation](https://raxos.dev/datetime/) | [Packagist](https://packagist.org/packages/raxos/datetime) | [Raxos](https://github.com/RaxosPHP/workspace)
 
 - `Date`, `Time` and `DateTime` with Chronos arithmetic and formatting.
 - JSON serialization and parsing through `StringParsableInterface`.
@@ -55,13 +55,13 @@ Arithmetic returns new instances. Choose a timezone explicitly for timestamps; `
 Run this library's Pest suite from the Raxos workspace:
 
 ```sh
-git clone --recurse-submodules https://github.com/basmilius/raxos.git
+git clone --recurse-submodules https://github.com/RaxosPHP/workspace.git
 cd raxos
 composer install
 vendor/bin/pest --testsuite=datetime
 ```
 
-See [Testing Raxos](https://github.com/basmilius/raxos/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
+See [Testing Raxos](https://github.com/RaxosPHP/workspace/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
 
 ## License
 
